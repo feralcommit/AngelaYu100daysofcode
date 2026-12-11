@@ -37,7 +37,7 @@ This repo is my record of that journey.
 
 | Day | Project | Key concepts | Status |
 |-----|---------|--------------|--------|
-| [01](day-001-band-name-generator) | Band Name Generator | Variables, input(), print(), string concatenation | ⬜ |
+| [01](day-001-band-name-generator) | Band Name Generator | Variables, input(), print(), string concatenation | ✅ |
 | [02](day-002-tip-calculator) | Tip Calculator | Data types, type conversion, f-strings, rounding | ⬜ |
 | [03](day-003-treasure-island) | Treasure Island | Conditional statements, if/elif/else, logical operators | ⬜ |
 | [04](day-004-rock-paper-scissors) | Rock Paper Scissors | Randomisation, lists, indexing | ⬜ |
