@@ -4,7 +4,7 @@ My daily progress through [Dr. Angela Yu's 100 Days of Code](https://www.udemy.c
 Every day has its own folder with the code and a README covering the task, the concepts and what I learned.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-0%2F100_days-blue)
+![Progress](https://img.shields.io/badge/Progress-1%2F100_days-blue)
 ![Status](https://img.shields.io/badge/Status-In_progress-green)
 
 
