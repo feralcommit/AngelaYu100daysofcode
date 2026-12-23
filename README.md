@@ -4,7 +4,7 @@ My daily progress through [Dr. Angela Yu's 100 Days of Code](https://www.udemy.c
 Every day has its own folder with the code and a README covering the task, the concepts and what I learned.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-5%2F100_days-blue)
+![Progress](https://img.shields.io/badge/Progress-6%2F100_days-blue)
 ![Status](https://img.shields.io/badge/Status-In_progress-green)
 
 
@@ -40,9 +40,9 @@ This repo is my record of that journey.
 | [01](day-001-band-name-generator) | Band Name Generator | Variables, input(), print(), string concatenation | ✅ |
 | [02](day-002-tip-calculator) | Tip Calculator | Data types, type conversion, f-strings, rounding | ✅ |
 | [03](day-003-treasure-island) | Treasure Island | Conditional statements, if/elif/else, logical operators | ✅ |
-| [04](day-004-rock-paper-scissors) | Rock Paper Scissors | Randomisation, lists, indexing | ⬜ |
-| [05](day-005-password-generator) | Password Generator | For loops, range(), random | ⬜ |
-| [06](day-006-escape-the-maze) | Escape the Maze | Functions, while loops | ⬜ |
+| [04](day-004-rock-paper-scissors) | Rock Paper Scissors | Randomisation, lists, indexing | ✅ |
+| [05](day-005-password-generator) | Password Generator | For loops, range(), random | ✅ |
+| [06](day-006-escape-the-maze) | Escape the Maze | Functions, while loops | ✅ |
 | [07](day-007-hangman) | Hangman | Project combining loops, lists, conditions | ⬜ |
 | [08](day-008-caesar-cipher) | Caesar Cipher | Function parameters, encryption/decryption | ⬜ |
 | [09](day-009-secret-auction) | Secret Auction | Dictionaries, nesting | ⬜ |
